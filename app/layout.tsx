@@ -1,5 +1,3 @@
-// @ts-expect-error Global CSS is handled by Next.js at build time.
-import '@/app/ui/global.css';
 import { inter } from './ui/fonts';
 
 export default function RootLayout({
