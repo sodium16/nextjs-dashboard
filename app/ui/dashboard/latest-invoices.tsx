@@ -26,7 +26,7 @@ export default async function LatestInvoices() {
                     'border-t': i !== 0,
                   },
                 )}
-              >
+              >  
                 <div className="flex items-center">
                   <Image
                     src={invoice.image_url}
